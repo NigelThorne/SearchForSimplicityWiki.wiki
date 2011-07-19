@@ -9,7 +9,8 @@ Unit tests typically follow the AAA pattern
 1. Act - Perform the action under test
 1. Assert - Verify the expected behaviour occurred correctly
 
-### What makes good unit tests?
+[[Good Unit Tests]]
+
 Unit tests are either focused on Behaviour or Interaction. Do not mix these in a single test. Be careful not to test implementation details.
 ### Behaviour tests
 Behaviour tests will set an object up in a given state, perform an action, then check the resulting state of the object under test. If the object under tests interacts with other objects, then you set up those objects to respond correctly to any calls made on them, but you are not making any assertions (or expectations) about how these objects will be interacted with. This is called "stubbing". The intent here is to only couple the unit test to the behaviour it is focused on. The goal being that "The only thing that should cause the test to fail is a change in the behaviour under test".
