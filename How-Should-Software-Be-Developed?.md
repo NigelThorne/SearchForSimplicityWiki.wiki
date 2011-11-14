@@ -24,5 +24,6 @@ Getting this right quickly requires an iterative approach. IE. (you learn fastes
 * attribution bias  (you should have known better, I was unlucky)
 * confirmation bias (see I was right!.. that's just an exception)
 * bias bias (I'm not as bad as the others!)
+* historical bias ( Sunk cost.. We invested lots in this.. it must have value! )
 
 
