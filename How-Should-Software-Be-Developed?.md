@@ -26,4 +26,13 @@ Getting this right quickly requires an iterative approach. IE. (you learn fastes
 * bias bias (I'm not as bad as the others!)
 * historical bias ( Sunk cost.. We invested lots in this.. it must have value! )
 
+#Approach: Assume ignorance
+
+1/ Discover ignorance & How to reduce it.
+  - 6 hats
+  - fish bowls (discussion)
+  - personas
+
+
+Fractal estimation leads to accidental discovery... but in all leads to very little ignorance discovery. 
 
