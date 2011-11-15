@@ -19,7 +19,7 @@ Getting this right quickly requires an iterative approach. IE. (you learn fastes
 * You are ignorant of what is holding you back the most.
 * You don't know what you don't know.
 
-
+## Notes that need sorting... 
 # READ "A MIND OF IT'S OWN"
 * attribution bias  (you should have known better, I was unlucky)
 * confirmation bias (see I was right!.. that's just an exception)
