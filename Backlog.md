@@ -1,0 +1,8 @@
+Things to build skills in:
+* Kazoo
+* Yahoo Pipes
+* Pipe Programming in Ruby
+* Node.js
+* Scala (http://www.scala-lang.org/docu/files/ScalaByExample.pdf)
+* Google Sketchup
+* 
