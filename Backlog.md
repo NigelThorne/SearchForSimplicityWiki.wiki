@@ -5,4 +5,6 @@ Things to build skills in:
 * Node.js
 * Scala (http://www.scala-lang.org/docu/files/ScalaByExample.pdf)
 * Google Sketchup
-* 
+
+Things to investigate:
+* http://kogics.net/kojo
