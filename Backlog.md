@@ -8,3 +8,4 @@ Things to build skills in:
 
 Things to investigate:
 * http://kogics.net/kojo
+* Application Craft
