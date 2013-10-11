@@ -5,7 +5,7 @@ I used to saveAs the document, then rightclick then look for the file in file di
 
 Now... 
 
-Create a module with the following code... then import it into work (in the Normal modules) and excel. 
+Create a module with the following code... then import it into MSWord (in the Normal modules) and Excel. 
 Add a reference to the FM20.dll.
 Add a shortcut to the related macro... and there you go.
 
