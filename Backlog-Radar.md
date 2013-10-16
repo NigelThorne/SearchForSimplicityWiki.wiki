@@ -1,5 +1,7 @@
 Things to build skills in:
 * Kazoo
+I forget if I meant https://github.com/eltiare/kazoo or https://2600hz.atlassian.net/wiki/pages/viewpage.action?pageId=4194306. Probably the first one.
+
 * Yahoo Pipes
 * Pipe Programming in Ruby
 * Node.js
