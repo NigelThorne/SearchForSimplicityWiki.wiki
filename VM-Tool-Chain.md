@@ -1,6 +1,6 @@
 I want to get my head around management of VMs. 
 
-## [Vagrant,http://www.vagrantup.com/]
+## [Vagrant](http://www.vagrantup.com/)
 
 Tool to download and run a pre-defined VM image.
 
