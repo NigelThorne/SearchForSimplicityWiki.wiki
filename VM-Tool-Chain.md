@@ -44,3 +44,9 @@ This lets you put recipes into folders and have them run on the VM when you run 
 
 ## Chef
 
+So lets make some folders for Chef to use
+
+     mkdir -p ../my-recipes/cookbooks
+     mkdir -p ../my-recipes/roles
+     mkdir -p ../my-recipes/data_bags
+
