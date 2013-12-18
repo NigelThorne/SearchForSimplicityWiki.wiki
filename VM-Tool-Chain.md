@@ -50,3 +50,24 @@ So lets make some folders for Chef to use
      mkdir -p ../my-recipes/roles
      mkdir -p ../my-recipes/data_bags
 
+I found some Chef cookbooks at https://github.com/opscode-cookbooks
+
+I'll grab https://github.com/opscode-cookbooks/mysql
+
+     git clone https://github.com/opscode-cookbooks/mysql.git ../my-recipes/cookbooks/mysql
+
+So. Roles define a set of cookbooks for that role, so adding a role to a machine adds a bunch of recipes
+
+so if you make a file `roles/vagrant-test-box.rb`
+
+     # Name of the role should match the name of the file
+     name "vagrant-test-box"
+
+     # Run list function we mentioned earlier
+     run_list(
+         "recipe[apt]",
+         "recipe[apache2]",
+         "recipe[mysql]",
+         "recipe[php]"
+     )
+
