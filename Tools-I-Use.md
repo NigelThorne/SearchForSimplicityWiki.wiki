@@ -14,7 +14,7 @@ I wanted to give a shout-out to all the projects that make software I use every 
 
 ## Paid
 * Sublime Text 2
-* Visual Studio & Resharper
+* Resharper - Awesome Refactoring support for C# in visual studio.
 * Beyond Compare - file/folder comparison that lets you re-align matches to fix misalignment.
 
 ## Used to use a lot
