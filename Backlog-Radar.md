@@ -26,5 +26,34 @@ Things I need to evaluate still:
 * Application Craft
 * ARIA (http://www.w3.org/WAI/PF/aria/complete)
 
-Projects to do:
+# Projects to do:
 * Decision Tree - Justifications, Ramifications, Facts, Currents(like in water), Propositions
+
+# Books I have bought and haven't finished yet... 
+* Predicting the Unpredictable
+* How to Observe software systems: Gerald M Weighnurg [Note: I'm working my way through the Quality Software Management series]
+* Forecasting and Simulating Software Development Projects
+* PureScript by example
+* Confident Ruby
+* Programming Elixir
+* On Inteliligence
+* Implementing Domain Driven Design
+
+
+The Theme here seems to be "How to make software development predictable"; Systems thinking; and learning new languages.
+
+#Backlog
+* The Tao of Microservices 
+* Get it done on time! Critical Chain Project Management
+* Software for your head
+* Pro Docker
+* Social Selling
+* Rolling Rocks down hill
+
+
+# Read and Recommend
+* Hyper-Productive Knowledge Work Performance.-- TameFlow
+* Actionable Agile Metrics for Predictability: An Introduction => in short .. Model your projects
+* Impact mapping
+* The Goal
+* The Phoenix Project 
