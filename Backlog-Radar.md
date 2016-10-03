@@ -11,6 +11,8 @@ Things on my Radar -- I see value and would like to find a place to use it:
 * Elixir -- develop using actors. (like microservices but done right?).
 * Aws Lambda -- no server.. just behavior.
 * Azure Automation -- like Lambda but Microsoft.
+* https://claudiajs.com/ -- AWS lambda made easy. It's like writing a sinatra app, but deploys as a set of AWS lamda triggers.
+
 
 Things I am expecting to see in the future
 ------------------------------------------
@@ -49,6 +51,7 @@ The Theme here seems to be "How to make software development predictable"; Syste
 * Pro Docker
 * Social Selling
 * Rolling Rocks down hill
+
 
 
 # Read and Recommend
