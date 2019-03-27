@@ -10,12 +10,15 @@ I wanted to give a shout-out to all the projects that make software I use every 
 * WinSplit Revolution - tiling window management for Windows
 * Git (which for me has taken over from the now abandoned Bazaar)
 * Growl
-* ZBar [http://www.zhornsoftware.co.uk/zbar/index.html#download]
+* VSCode
+
 
 ## Paid
 * Sublime Text 2
 * Resharper - Awesome Refactoring support for C# in visual studio.
 * Beyond Compare - file/folder comparison that lets you re-align matches to fix misalignment.
+* PyCharm
+
 
 ## Used to use a lot
 * TortoiseSVN 
