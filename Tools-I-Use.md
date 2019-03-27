@@ -3,8 +3,8 @@ I wanted to give a shout-out to all the projects that make software I use every 
 ## Free
 * Gmail
 * Chrome
-* Console2 - A much nicer windows console. (You can copy text in lines, not just blocks)
-* Workflowy
+* Cmder (which uses Clink for among other things git command Tab completion)
+* Dynalist
 * VLC
 * AutoHotKey - Automate mouse/key events. (I make Outlook work like gmail with this)
 * WinSplit Revolution - tiling window management for Windows
